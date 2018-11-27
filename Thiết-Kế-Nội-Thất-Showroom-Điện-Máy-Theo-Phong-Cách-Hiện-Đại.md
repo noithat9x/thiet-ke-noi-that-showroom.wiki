@@ -1,4 +1,4 @@
-Thiết kế nội thất showroom điện máy hiện đang chiếm vai trò khá lớn trên thị trường. Bởi nhu cầu sử dụng điện máy, điện lạnh các thiết bị công nghệ của người dân ngày càng gia tăng mạnh mẽ. Mỗi năm lượng khách hàng ghé thăm và  mua sắm tăng vọt nhanh chóng. Vì vậy để năng cao vị thế cạnh tranh và làm hài lòng khách hàng chắc chắn lựa chọn thiết kế showroom nội thất điện máy là điều không thể bỏ qua của những người làm chủ.
+Thiết kế nội thất showroom điện máy hiện đang chiếm vai trò khá lớn trên thị trường. Bởi nhu cầu sử dụng điện máy, điện lạnh các thiết bị công nghệ của người dân ngày càng gia tăng mạnh mẽ. Mỗi năm lượng khách hàng ghé thăm và  mua sắm tăng vọt nhanh chóng. Vì vậy để nâng cao vị thế cạnh tranh và làm hài lòng khách hàng chắc chắn lựa chọn thiết kế showroom nội thất điện máy là điều không thể bỏ qua của những người làm chủ.
 
 ## Vai trò của thiết kế nội thất showroom điện máy trong kinh doanh
 
@@ -18,6 +18,7 @@ Sử dụng các mẫu thiết kế nội thất showroom điện máy của N�
 
 Với mẫu thiết kế nội thất showroom điện máy màu sắc thường được chọn là màu trắng sáng. Màu trắng của sàn nhà, kệ trưng bày sản phẩm. Bởi màu trắng sẽ tạo nên sự sang trọng và tôn lên giá trị của sản phẩm. Ngoài ra màu tắng giúp kích thích thị giác, tạo cảm giác không gian được mở rộng và thoải mái hơn khi mua sắm tại showroom. Tuy nhiên tùy theo loại sản phẩm điện máy kinh doanh mà kiến trúc sư sẽ tư vấn để khách hàng chọn màu nội thất thích hợp và tối ưu nhất.
 
+Tham khảo: [Mê mẩn trước 7 mẫu thiết kế showroom điện thoại đẹp nhất 2018](http://vietnamembassy-myanmar.org/thiet-ke-showroom/)
 ## Bố trí các thiết kế nội thất showroom điện máy khoa học
 
 Vị trí sắp xếp của các loại nội thất cũng cần chú ý quan tâm. Với mẫu thiết kế nội thất showroom điện máy việc bố trí nội thất cần khoa học và logic. Bởi các sản phẩm có thể khá nhỏ hoặc rất lớn. Ví dụ với sản phẩm công nghệ như máy tính, điện thoại, usb, nội thất cần thiết là các tủ kính có chia các vách ngăn nhỏ. Như vậy vừa đảm bảo diện tích cửa hàng vừa tạo tầm nhìn cho khách hàng quan sát sản phẩm. Còn đối với các sản phẩm lớn hơn cần các loại bàn trưng bày với diện tích lớn nhưng không quá xâm lấn lối đi của khách hàng.
