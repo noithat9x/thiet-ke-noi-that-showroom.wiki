@@ -36,5 +36,5 @@ Trong Showroom điện máy, đồ dùng nội thất không cần nhiều, khô
 Khi có ý định đến cửa hàng điện máy, điểm mà khách hàng lưu ý đầu tiên đó là cách trưng bày và bố trí các sản phẩm ở showroom điện máy phải logic, nổi bật và bắt mắt. Trên đây là những tiêu chí cần thực hiện và những điều cần tránh hữu hiệu khi thiết kế nội thất showroom điện máy hiệu quả.
 
 **Liên kết tham khảo:**
-* [Một số lưu ý khi thiết kế nội thất showroom - noithat9x](https://noithat9x.hatenablog.com/entry/2018/03/17/161506)
+* [Một số lưu ý khi thiết kế nội thất showroom - noithat9x](https://deborahdachinger.com/thiet-ke-thi-cong-showroom/)
 * [Các dự án thiết kế và thi công nội thất showroom - Đầu Tư 9X](http://dautu9x.vn/du-an/showrooom/)
