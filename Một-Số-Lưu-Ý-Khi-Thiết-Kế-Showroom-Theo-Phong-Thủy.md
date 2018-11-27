@@ -1,4 +1,4 @@
-_Showroom là địa chỉ trưng bày, giới thiệu sản phẩm, dịch vụ trực tiếp của công ty. Vì vậy ngoài vị trí tọa lạc thuận lợi thì thiết kế nội thất cũng đóng vai trò quan trọng. Đặc biệt thiết lế nội thất showroom theo phong thủy sẽ giúp bạn có công việc linh doanh, buôn bán thuận lợi hơn._
+_Showroom là địa chỉ trưng bày, giới thiệu sản phẩm, dịch vụ trực tiếp của công ty. Vì vậy ngoài vị trí tọa lạc thuận lợi thì thiết kế nội thất cũng đóng vai trò quan trọng. Đặc biệt thiết lế nội thất showroom theo phong thủy sẽ giúp bạn có công việc kinh doanh, buôn bán thuận lợi hơn._
 
 Dưới đây 9X Interior sẽ tư vấn cho khách hàng các thiết kế nội thất showroom họp phong thủy, hợp mệnh gia chủ.
 
@@ -14,6 +14,8 @@ Bên cạnh đó bạn cần lưu ý đến các màu sắc gây tương khắc,
 ## Về lựa chọn vị trí showroom hợp phong thủy
 
 Khi thiết kế nội thất showroom theo phong thủy vị trí cũng là một yếu tố cần quan tâm. Lưu ý đầu tiên đó chính là không nên chọn địa điểm showroom tại ngã ba hình chữ T hoặc chữ Y. Tại các địa điểm này kinh doanh thường gặp những bất lợi. Ngoài ra khi gặp các trường hợp rủi ro xảy ra rất khó để thoát hiểm.
+
+Tham khảo: [11 điều phong thủy cấm kỵ trong thiết kế showroom, cửa hàng mới](http://vietnamembassy-bangladesh.org/thiet-ke-showroom-cua-hang/)
 
 ![Lưu ý thiết kế nội thất showroom theo phong thủy](http://gianguyenidc.vn/wp-content/uploads/2016/08/ban-ve-thiet-ke-thi-cong-noi-that-phong-hat-karaoke-showroom-1.jpg)
 
