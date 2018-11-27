@@ -7,6 +7,8 @@ Thiết kế nội thất showroom đang là trào lưu được các chủ doan
 
 Showroom là nơi trực tiếp trưng bày, giới thiệu sản phẩm của doanh nghiệp đến với khách hàng. Nội thất showroom có nhiều xu hướng thiết kế khác nhau, năm 2018 xu hướng nội thất showroom được thiết kế theo phong cách sáng tạo đang là trung tâm được nhiều người lựa chọn. Khi có ý định tham khảo và tìm hiểu về sản phẩm thì khách hàng thường quan tâm đến phong cách trưng bày của showroom.
 
+**Khám phá:**[Xu hướng thiết kế thi công showroom mới nhất 2018](https://knowermusic.com/thiet-ke-thi-cong-showroom/)
+
 Sáng tạo là một trong những đặc trưng quan trọng trong thiết kế nội thất showroom cho các doanh nghiệp nhằm cung cấp dịch vụ hướng tới mọi đối tượng khách hàng. Cách thiết kế nội thất showroom sáng tạo thường có sự sắp xếp và kết hợp hài hòa giữa các sản phẩm với nhau nhằm tạo tính hấp dẫn và lôi cuốn khách hàng.
 ![Thiết kế showroom theo phong cách hiện đại](http://dautu9x.vn/Z/photo/2017/02/Thi%E1%BA%BFt-k%E1%BA%BF-v%C3%A0-thi-c%C3%B4ng-showroom-th%E1%BB%9Di-trang-Vincy-Tr%C3%A0ng-Ti%E1%BB%81n-Plaza-2.jpeg)
 ## Xu hướng thiết kế nội thất showroom tạo dấu ấn riêng biệt
